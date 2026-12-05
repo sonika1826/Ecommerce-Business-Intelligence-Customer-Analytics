@@ -48,20 +48,14 @@ The project uses nine main tables:
 ```text
 Ecommerce-Business-Intelligence-Customer-Analytics/
 │
-├── SQL_Queries/
-│   ├── 01_Database_Setup_and_Data_Validation.sql
-│   ├── 02_Business_KPI_Analysis.sql
-│   ├── 03_Exploratory_Data_Analysis.sql
-│   ├── 04_Advanced_SQL_Analysis.sql
-│   └── 05_Additional_Business_Analysis.sql
-│
-├── ER_Diagram/
-│   ├── Ecommerce_ER_Diagram.png
-│   └── Ecommerce_ER_Diagram.mwb
-│
+├── 01_Database_Setup_and_Data_Validation.sql
+├── 02_Business_KPI_Analysis.sql
+├── 03_Exploratory_Data_Analysis.sql
+├── 04_Advanced_SQL_Analysis.sql
+├── 05_Additional_Business_Analysis.sql
+├── Ecommerce_ER_Diagram.png
+├── Ecommerce_ER_Diagram.mwb
 ├── Ecommerce_Business_Insights.docx
-│
-│
 └── README.md
 ```
 
